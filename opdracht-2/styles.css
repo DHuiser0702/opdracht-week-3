@@ -1,0 +1,66 @@
+/* --------------- Opdracht 2 --------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-width: 250px;
+}
+
+.sidebar ul{
+    list-style: none;
+}
+.sidebar > ul > li:first-child{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebar > ul > li:first-child img{
+    margin-right: 10px;
+}
+
+.sidebar > ul > li a{
+    display: flex;
+    justify-content: start;
+    margin-bottom: 20px;
+
+}
+
+.sidebar > ul > li a img {
+    margin-right: 10px;
+}
+
+.sidebar > ul:last-child{
+    margin-top: auto;
+}
+
+.sidebar > ul:last-child button{
+    width: 100%;
+}
+.header{
+    position: relative;
+    overflow-y: scroll;
+   text-align: center;
+    align-items: center;
+}
+
+.image-wrapper{
+    align-items: center;
+
+}
+
+.main{
+    overflow-y: scroll;
+}
